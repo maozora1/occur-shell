@@ -4,6 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import Qt5Compat.GraphicalEffects
 import qs
+import qs.services
 
 PanelWindow {
     id: panWindow
@@ -72,7 +73,7 @@ PanelWindow {
 	    Text {
 		id: dateWidget
 		color: Colors.md3.primary
-                text: Qt.formatDateTime(clock.date, "dddd MMM d")
+                text: TimeService.dateLong
 		font.family: 'Google Sans'
 		font.pixelSize: 50
 
@@ -81,7 +82,7 @@ PanelWindow {
 	    Text {
 		id: clockWidget
 		color: Colors.md3.primary
-                text: Qt.formatDateTime(clock.date, "hh:mm")
+                text: TimeService.time24
 		font.family: 'Google Sans'
 		font.pixelSize: 90
 	    }
@@ -106,11 +107,6 @@ PanelWindow {
 		opacity: 0.75
 	    }
 	}
-	
-	SystemClock {
-	    id: clock
-	    precision: SystemClock.Minutes
-	  } 
     }
 
 }

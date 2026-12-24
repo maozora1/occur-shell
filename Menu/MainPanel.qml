@@ -13,13 +13,13 @@ PanelWindow {
 	top: true
     }
 
-    implicitHeight: 400 + 30
-    implicitWidth: 400 + 30
+    implicitHeight: 430
+    implicitWidth: 430
 
     color: 'transparent'
 	
     Rectangle {
-	id: rect 
+	id: main
 	implicitWidth: menuOpen ? 400 : 300
 	implicitHeight: menuOpen ? 400 : 300
 	anchors.centerIn: parent
@@ -36,10 +36,12 @@ PanelWindow {
 	} 
 	
 	Rectangle {
+	    id: content
+	    visible: true
 	    implicitHeight: menuOpen ? 100 : 10
 	    implicitWidth: menuOpen ? 370 : 10
 	    color: 'Transparent'
-	    x: 13
+	    x: 13 
 
 	    Behavior on implicitHeight { 
 		SpringAnimation { spring: 8; damping: 0.75 }
@@ -67,19 +69,4 @@ PanelWindow {
         function show() : void { root.menuOpen = true }
         function hide() : void { root.menuOpen = false }
     }
-
-    MouseArea {
-	anchors.fill: parent
-	hoverEnabled: true
-	onExited: {
-	    toggleProc.running = true
-	}
-    }
-
-    Process {
-	id: toggleProc
-	running: false
-	command: ["sh", "-c", "sleep 0.2 && qs -p ~/.config/quickshell/chromeshell ipc call menu hide"]
-    }
-
 }

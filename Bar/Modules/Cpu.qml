@@ -1,4 +1,3 @@
-import Quickshell
 import Quickshell.Io
 import QtQuick
 import QtQuick.Layouts
@@ -48,7 +47,7 @@ Rectangle {
 	command: ["sh", "-c", "qs -p ~/.config/quickshell/chromeshell ipc call cpu toggle"]
     }
 
-    radius: 17
+    radius: 12
     color: Colors.md3.background
 
     property int cpuUsage: 0

@@ -7,7 +7,7 @@ import qs
 
 Rectangle {
     color: Colors.md3.background
-    radius: 17
+    radius: 12
     implicitHeight: 38
     implicitWidth: label.implicitWidth + 40
 

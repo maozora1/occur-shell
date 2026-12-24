@@ -28,7 +28,7 @@ RowLayout {
     Rectangle {
         implicitHeight: 38
         implicitWidth: label.implicitWidth + 40
-        radius: 17
+        radius: 12
         color: Colors.md3.background
 
         Behavior on implicitWidth {

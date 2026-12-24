@@ -1,5 +1,3 @@
-import Quickshell
-import Quickshell.Io
 import Quickshell.Networking
 import QtQuick
 import QtQuick.Layouts
@@ -26,7 +24,7 @@ Rectangle {
 	return String.fromCodePoint(0xF091F + (tier - 1) * 3 )
     }
 
-    radius: 16
+    radius: 20
 
     color: root.active ? Colors.md3.primary : Colors.md3.tertiary
 
@@ -90,4 +88,4 @@ Rectangle {
 	}
 	onClicked: console.log("network: clicked")
     }
-}
+} 
