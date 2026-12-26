@@ -8,10 +8,10 @@ import "OSD" as OSD
 import "Menu" as Menu
 import "Bar" as Bar
 import "Bar/Modules" as Modules
-import "Bar/ModuleMenus" as Menus
+import "Bar/Modules/ModuleMenus" as ModuleMenu
 
 ShellRoot {
-    Menus.BluetoothMenu {}
+    ModuleMenu.BluetoothMenu {}
     Menu.MainPanel {}
     Widgets.ClockWidget {}
     Widgets.Visualizer {}

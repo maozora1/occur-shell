@@ -6,7 +6,7 @@ import qs
 Rectangle {
     id: root
 
-    implicitHeight: 37
+    implicitHeight: 36
     implicitWidth: 58 + label.implicitWidth
 
     Behavior on implicitWidth {

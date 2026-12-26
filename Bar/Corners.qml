@@ -8,7 +8,9 @@ import qs.services
 
 PanelWindow {
     id: root
-    property color mainColor: Qt.darker(Colors.md3.background, 1.5)
+    property color mainColor: Qt.darker(Colors.md3.surface_container_lowest, 1.07)
+
+
     anchors {
 	top:true
         right:true

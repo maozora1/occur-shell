@@ -18,12 +18,12 @@ Item {
             left: true
         }
         implicitHeight: 43
-        color: Qt.darker(Colors.md3.background, 1.5)
+        color: Qt.darker(Colors.md3.surface_container_lowest, 1.07)
 
         RowLayout {
             anchors.fill: parent
-            anchors.leftMargin: 5
-            anchors.rightMargin: 5
+            anchors.leftMargin: 8
+            anchors.rightMargin: 8
             anchors.bottomMargin: 1
             spacing: 8
 

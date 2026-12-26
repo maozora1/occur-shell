@@ -6,9 +6,10 @@ import qs
 
 Rectangle {
     id: root
-    implicitHeight: 38
+    implicitHeight: 36
     implicitWidth: 80
-    color: "transparent"
+    color: Colors.md3.background
+    radius: 200
 
     RowLayout {
         anchors.fill: parent

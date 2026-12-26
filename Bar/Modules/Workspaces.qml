@@ -5,15 +5,16 @@ import qs
 import qs.services
 
 Rectangle {
-    implicitHeight: 38
+    implicitHeight: 36
     implicitWidth: wsLayout.implicitWidth + 25
-    color: "transparent"
+    color: Colors.md3.background
+    radius: 200
 
     RowLayout {
         id: wsLayout
         implicitWidth: 300
         anchors.centerIn: parent
-        spacing: 7
+        spacing: 5
 
         Repeater {
             model: NiriService.niri.workspaces
@@ -54,27 +55,15 @@ Rectangle {
                     }
                 }
 
-                Process {
-                    id: sfxHoverProc
-                    command: ["sh", "-c", "sleep 0.05 && paplay ~/.config/quickshell/chromeshell/reuseable/TW_SIP_Calm.ogg && sleep 0.2"]
-                }
-
-                Process {
-                    id: sfxClickProc
-                    command: ["sh", "-c", "paplay ~/.config/quickshell/chromeshell/reuseable/TW_SIP_Fun.ogg"]
-                }
-
                 MouseArea {
                     anchors.fill: parent
                     hoverEnabled: true
                     cursorShape: Qt.PointingHandCursor
                     onEntered: {
-                        parent.opacity = 0.8;
-                        sfxHoverProc.running = true;
+                        parent.opacity = 0.5;
                     }
                     onExited: parent.opacity = 1
                     onClicked: {
-                        sfxClickProc.running = true;
                         NiriService.niri.focusWorkspaceById(model.id);
                     }
                 }
